@@ -46,7 +46,7 @@ export default function Login() {
       >
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <Logo size={42} />
-          <Txt style={{ fontSize: 40, lineHeight: 48, fontWeight: '800', letterSpacing: -2 }}>Minute</Txt>
+          <Txt style={{ fontSize: 40, lineHeight: 48, fontWeight: '800', letterSpacing: -2 }}>Jhalki</Txt>
         </View>
         <Txt style={{ fontSize: 19, lineHeight: 26, color: colors.soft }}>Movies and web series, one minute at a time.</Txt>
         {message && <Txt accessibilityLiveRegion="polite" style={{ color: error ? colors.danger : colors.text }}>{message}</Txt>}

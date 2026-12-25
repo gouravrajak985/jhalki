@@ -79,7 +79,7 @@ before(async () => {
   fake = new FakeRazorpay()
   const billing = new Billing({ db, fake, razorpay: new Razorpay(fake) })
   accounts = new Accounts({ db, videos, billing })
-  app = await buildApp({ db, billing, accounts, videos, verifyGoogle: devVerifier, mediaSecret: 'test', adminEmails: ['admin@test.dev'], supportEmail: 'help@minute.test', allowAnyOrigin: true })
+  app = await buildApp({ db, billing, accounts, videos, verifyGoogle: devVerifier, mediaSecret: 'test', adminEmails: ['admin@test.dev'], supportEmail: 'help@jhalki.test', allowAnyOrigin: true })
   plan = (await db.query(`INSERT INTO plans (period, amount) VALUES ('monthly', 9900) RETURNING id`))[0]!.id
   await join('admin')
 })
@@ -223,8 +223,8 @@ test('the web page deletes without the app, also for a banned account, and the b
   await join('ziad')
   const page = await app.inject('/delete-account')
   assert.equal(page.statusCode, 200)
-  assert.match(page.body, /Minute/)
-  assert.match(page.body, /help@minute\.test/)
+  assert.match(page.body, /Jhalki/)
+  assert.match(page.body, /help@jhalki\.test/)
 
   assert.equal((await web('look', 'nobody')).json().code, 'NO_ACCOUNT')
   assert.equal((await app.inject({ method: 'POST', url: '/delete-account/confirm', payload: { idToken: 'made up' } })).statusCode, 401)
@@ -232,7 +232,7 @@ test('the web page deletes without the app, also for a banned account, and the b
   assert.ok(await row('ziad'), 'looking deletes nothing')
 
   await call('admin', 'POST', `/admin/users/${ids.ziad}/ban`, { reason: 'Copied videos.' })
-  assert.match((await login('ziad')).json().message, /Copied videos\. If this is a mistake, write to help@minute\.test\./)
+  assert.match((await login('ziad')).json().message, /Copied videos\. If this is a mistake, write to help@jhalki\.test\./)
   assert.equal((await web('confirm', 'ziad')).statusCode, 204)
   await accounts.tick(fail)
   const left = await row('ziad')

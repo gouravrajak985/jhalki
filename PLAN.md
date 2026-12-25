@@ -1,4 +1,4 @@
-# Streaming app: plan
+# Jhalki: plan
 
 Status: steps 1 (server), 2 (first app screens), 3 (video), 4 (publisher), 5 (admin screens), 6 (Razorpay, paywall, earnings) and 7 (push, account deletion, reports, blocking) are built and tested in a browser preview on this PC. Razorpay and push were tested with stand-ins, not with the real services yet. Video runs on this PC; AWS is not set up. Not yet run on a phone. Next: step 8, Play Billing and the store release. Items marked **(assumed)** were not decided by you; change any of them.
 
@@ -37,7 +37,7 @@ Status: steps 1 (server), 2 (first app screens), 3 (video), 4 (publisher), 5 (ad
 - **Reports (assumed):** an admin gets one message per reported title or publisher, however many people report it, until it is handled. Child safety reports come first. The person who reported it gets the answer in the inbox.
 - **Free episodes (assumed):** the publisher marks which episodes are free. The paywall appears at the first locked one.
 - **Copy protection (assumed):** expiring signed links and blocked screen recording in version 1. Full DRM comes later.
-- **App name (assumed):** "Minute" is a placeholder. The Android ID `com.minuteapp.reels` can never change after the first Play Store upload, so settle the name before then.
+- **App name (decided):** Jhalki (झलकी), a glimpse or a short skit. The Android ID is `com.jhalki.app` and can never change after the first Play Store upload. Still to do before then: a trademark check, and registering jhalki.in or jhalki.app. jhalki.com belongs to somebody else.
 - **Stack (assumed):** Expo app (development build, because native Google Sign-In does not run in Expo Go), Node.js + TypeScript server, PostgreSQL.
 
 ## Look
@@ -85,7 +85,7 @@ The privacy policy (step 8) must say the same. Titles, videos and covers are del
 Without this setup the app works and only the inbox is used. Free, apart from the Play developer account.
 
 1. Make a free Expo account. In the `app` folder run `npx eas-cli init`. It writes the project ID into `app.json`.
-2. Make a Firebase project and add an Android app with the package name `com.minuteapp.reels`. Download `google-services.json` into `app`, and add `"googleServicesFile": "./google-services.json"` under `android` in `app/app.json`.
+2. Make a Firebase project and add an Android app with the package name `com.jhalki.app`. Download `google-services.json` into `app`, and add `"googleServicesFile": "./google-services.json"` under `android` in `app/app.json`.
 3. In Firebase, create a service account key and upload it to Expo as the **FCM V1** key (expo.dev > the project > Credentials). Never put this key in the app.
 4. Make a development build and install it on a phone. Push does not work in Expo Go on Android or in the browser.
 

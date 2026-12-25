@@ -14,7 +14,7 @@ const reasonBody = {
 
 // No letters or digits that look alike, because people type this into their page.
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'
-const newCode = () => `MINUTE-${Array.from({ length: 8 }, () => ALPHABET[randomInt(ALPHABET.length)]).join('')}`
+const newCode = () => `JHALKI-${Array.from({ length: 8 }, () => ALPHABET[randomInt(ALPHABET.length)]).join('')}`
 
 const APPLICATION = `a.id, a.platform, a.page_url AS "pageUrl", a.status, a.reason, a.created_at AS "createdAt"`
 

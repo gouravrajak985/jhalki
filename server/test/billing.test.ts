@@ -112,7 +112,7 @@ test('the payment page shows the price, escapes names, and only returns to the a
   await db.query('UPDATE users SET name = $2 WHERE id = $1', [viewer, '</script><script>alert(1)</script>'])
   const { payPath } = (await subscribe()).body
   const page = async (back: string) => (await app.inject({ url: `${payPath}?back=${encodeURIComponent(back)}` })).body
-  const html = await page('minute://plan')
+  const html = await page('jhalki://plan')
   assert.match(html, /₹99 a month/)
   assert.match(html, /checkout\.razorpay\.com/)
   assert.doesNotMatch(html, /<script>alert/)

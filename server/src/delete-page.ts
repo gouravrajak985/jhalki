@@ -6,7 +6,7 @@ export function deletePage(o: { googleClientId?: string; testLogin: boolean; sup
   const mail = o.supportEmail ? `<a href="mailto:${escape(o.supportEmail)}">${escape(o.supportEmail)}</a>` : ''
   return shell(`<h1>Delete your account</h1>
 <div id="start" class="stack">
-  <p>This deletes your Minute account and its data. It cannot be undone.</p>
+  <p>This deletes your Jhalki account and its data. It cannot be undone.</p>
   ${google ? '<p>Sign in with the Google account you use in the app. You will see what is deleted before anything happens.</p><div id="google"></div>' : ''}
   ${o.testLogin ? '<label for="email">Test login, on this computer only</label><input id="email" type="email" value="viewer@test.dev"><button id="test" type="button">Continue</button>' : ''}
   ${!google && !o.testLogin ? `<p>${mail ? `Write to ${mail} from the address you sign in with.` : 'Open the app, then go to Profile, Settings, Delete account.'}</p>` : ''}

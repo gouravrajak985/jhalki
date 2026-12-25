@@ -211,7 +211,7 @@ export function accountRoutes(
     const profile = await o.verifyGoogle(idToken)
     if (!profile) throw new ApiError(401, 'GOOGLE_SIGN_IN_FAILED', 'Google sign-in failed. Please try again.')
     const [user] = await db.query('SELECT id FROM users WHERE google_sub = $1 AND deleted_at IS NULL', [profile.sub])
-    if (!user) throw new ApiError(404, 'NO_ACCOUNT', `There is no Minute account for ${profile.email}. It may be deleted already.`)
+    if (!user) throw new ApiError(404, 'NO_ACCOUNT', `There is no Jhalki account for ${profile.email}. It may be deleted already.`)
     return user.id as string
   }
   app.post<{ Body: { idToken: string } }>('/delete-account/look', withGoogle, async (req) => accounts.summary(await owner(req.body.idToken)))

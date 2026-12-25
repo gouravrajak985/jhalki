@@ -90,7 +90,7 @@ test('apply, get rejected, apply again, get accepted', async () => {
   const apply = (extra = {}) => call('POST', '/publisher/application', 'asha', { platform: 'instagram', page: '@asha', phone: '98765 43210', acceptTerms: true, ...extra })
   assert.equal((await apply()).body.code, 'NO_CODE')
   const { body: first } = await call('GET', '/publisher/application', 'asha')
-  assert.match(first.code, /^MINUTE-[A-Z2-9]{8}$/)
+  assert.match(first.code, /^JHALKI-[A-Z2-9]{8}$/)
   assert.equal((await call('GET', '/publisher/application', 'asha')).body.code, first.code)
   assert.equal((await apply({ acceptTerms: false })).status, 400)
   assert.equal((await apply({ phone: '12345' })).body.code, 'BAD_PHONE')

@@ -50,7 +50,7 @@ function open() {
   new Razorpay({
     key: o.key,
     subscription_id: o.subscription,
-    name: 'Minute',
+    name: 'Jhalki',
     description: 'Every ' + o.every,
     prefill: { name: o.name, email: o.email },
     theme: { color: '#5649F2', backdrop_color: '#08080B' },

@@ -118,7 +118,7 @@ export const Logo = ({ size = 36 }: { size?: number }) => (
     end={{ x: 1, y: 0.8 }}
     style={{ width: size, height: size, borderRadius: size * 0.32, alignItems: 'center', justifyContent: 'center' }}
   >
-    <Text style={{ color: '#FFFFFF', fontWeight: '800', fontSize: size * 0.62, lineHeight: size * 0.8 }}>M</Text>
+    <Text style={{ color: '#FFFFFF', fontWeight: '800', fontSize: size * 0.62, lineHeight: size * 0.8 }}>J</Text>
   </LinearGradient>
 )
 

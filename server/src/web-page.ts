@@ -9,7 +9,7 @@ export const shell = (body: string) => `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Minute</title>
+<title>Jhalki</title>
 <style>
   :root { color-scheme: dark }
   * { box-sizing: border-box }
@@ -35,5 +35,5 @@ export const shell = (body: string) => `<!DOCTYPE html>
   [hidden] { display: none !important }
 </style>
 </head>
-<body><main><div class="brand"><span class="mark" aria-hidden="true">M</span>Minute</div>${body}</main></body>
+<body><main><div class="brand"><span class="mark" aria-hidden="true">J</span>Jhalki</div>${body}</main></body>
 </html>`

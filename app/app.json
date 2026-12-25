@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Minute",
-    "slug": "minute",
+    "name": "Jhalki",
+    "slug": "jhalki",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.minuteapp.reels"
+      "bundleIdentifier": "com.jhalki.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.minuteapp.reels",
+      "package": "com.jhalki.app",
       "blockedPermissions": [
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
@@ -52,7 +52,7 @@
         }
       ]
     ],
-    "scheme": "minute",
+    "scheme": "jhalki",
     "backgroundColor": "#08080B"
   }
 }

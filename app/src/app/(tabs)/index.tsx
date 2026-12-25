@@ -39,7 +39,7 @@ export default function HomeScreen() {
       </ScrollView>
       <View style={[styles.header, { paddingTop: insets.top }, scrolled && { backgroundColor: colors.slate }]}>
         <Logo />
-        <Txt size="title" style={{ flex: 1 }}>Minute</Txt>
+        <Txt size="title" style={{ flex: 1 }}>Jhalki</Txt>
         <IconButton icon="bell" label={`Notifications, ${unread} unread`} dot={unread > 0} onPress={() => router.push('/notifications')} />
         <IconButton icon="profile" label="Profile" onPress={() => router.navigate('/profile')} />
       </View>

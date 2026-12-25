@@ -270,7 +270,7 @@ export class Billing {
       const razorpayPlan = await this.#inTurn(`plan:${plan.id}`, async () => {
         const [p] = await this.db.query('SELECT * FROM plans WHERE id = $1', [plan.id])
         if (p!.razorpay_id && p!.razorpay_mode === this.mode) return p!.razorpay_id as string
-        const id = await this.#ask((r) => r.createPlan({ period: plan.period, amount: plan.amount, name: `Minute ${plan.period}` }))
+        const id = await this.#ask((r) => r.createPlan({ period: plan.period, amount: plan.amount, name: `Jhalki ${plan.period}` }))
         await this.db.query('UPDATE plans SET razorpay_id = $2, razorpay_mode = $3 WHERE id = $1', [plan.id, id, this.mode])
         return id
       })

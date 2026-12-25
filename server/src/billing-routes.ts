@@ -5,7 +5,7 @@ import { ApiError } from './errors.ts'
 import { closedPage, payPage } from './pay-page.ts'
 
 const idParams = { type: 'object', required: ['id'], properties: { id: { type: 'string', format: 'uuid' } } } as const
-const RETURN_TO_APP = 'minute://plan'
+const RETURN_TO_APP = 'jhalki://plan'
 
 export async function billingRoutes(
   app: FastifyInstance,

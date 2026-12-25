@@ -1,4 +1,6 @@
-# Streaming app
+# Jhalki
+
+A streaming app for vertical movies and web series, up to 60 seconds a video. React Native app and Node server.
 
 See [PLAN.md](PLAN.md) for decisions and build order.
 
