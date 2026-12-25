@@ -2,6 +2,11 @@
 
 See [PLAN.md](PLAN.md) for decisions and build order.
 
+First time on a computer (Node 26):
+
+    npm --prefix server ci
+    npm --prefix app ci
+
 Run each in its own terminal:
 
     npm --prefix server run dev:sample    # server with sample titles and test logins, port 4000
